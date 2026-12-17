@@ -1,7 +1,7 @@
-# RBVIV Systems — 10-Track Portfolio & Active Revenue State Ledger (v5.4.7 — December 17, 2026)
+# RBVIV Systems — 10-Track Portfolio & 12-Play Active Revenue Ledger (v5.4.8 — December 17, 2026)
 
 - Studio Identity: RBVIV Systems (ops@rbviv-x402.workers.dev | https://github.com/raybv-iv)
-- Reconciled Portfolio Count: 69 Core Packaged Projects (Core #01 to Core #69) + 5 Active Pure-Revenue Extensions (Ext #70 to Ext #74) = 74 Cataloged Systems, packaged across 72 SHA-256-Verified Release Archives (69 Core + 3 Companion Bundles, 1,430 packaged files, 90 automated test suites passing with 0 defects).
+- Reconciled Portfolio Count: 69 Core Packaged Projects (Core #01 to Core #69) + 3 Companion Packaging Bundles (Bundle B1 to Bundle B3) = 72 SHA-256-Verified Release Archives (1,430 packaged files, 90 automated test suites passing with 0 defects), paired with the complete 12-Play Pure-Revenue Execution Lineup below.
 
 ## 1. Track-by-Track Summary (69 Core Projects + 3 Companion Bundles = 72 Archives)
 
@@ -41,25 +41,52 @@
 10. Track 10 — PATROLL Prior-Art Dossiers, Special Situations & Capital Plumbing (5 Core Projects + 2 Companion Prior-Art Bundles = 7 Archives):
     - All 9 open December 2026 Unified Patents PATROLL invalidity submissions filed and confirmed live (9/9 submitted), alongside special-situations odd-lot, settlement, vault-spread, and fixed-income/tax plumbing evaluators.
 
-## 2. Active Pure-Revenue Extensions (`Ext #70` to `Ext #74`) & 12-Play Priority Lineup
+## 2. Complete 12-Play Pure-Revenue Execution Lineup (All 12 Plays in Full Detail)
 
-### A. 5 Active Pure-Revenue Extensions
-- Ext #70 — Isolated Low-Competition Resting Liquidity Maker (`kalshi-polymarket-lowcomp-lip-maker`): Standalone per-second resting-order quoting worker targeting `Competition: Low` slow-drifting weather, milestone, and consumer liquidity pools (1/5 Target Size Reference Price + VPIN toxicity quote-pull shield), strictly isolated from directional trading engines.
-- Ext #71 — Overnight 64-Rollout GRPO RL Task Pass-Rate Calibrator (`swe-rl-64rollout-calibrator`, extending Core #43): Automated 64-rollout pass-rate verifier filtering anti-cheat Docker SWE bug-fix environments into buyers' required 2% to 25% non-zero-gradient solve window for funded RL lab bounties and task vendors.
-- Ext #72 — Standing Instant-Buyback Spread Arbitrage Scanner (`standing-bid-instant-buyback-scanner`, extending Core #61 & Core #69): Compares live Buy-It-Now marketplace asks directly against standing instant-cash buyout desks across vaulted graded cards, 30+ ISBN buyback desks, and industrial PLC surplus desks.
-- Ext #73 — Hourly Coding, Quant & Data AI Rubric Accelerator (`hourly-ai-rubric-accelerator`): Rubric-validation and local test-harness tooling for deterministic hourly software engineering, quantitative finance, and data-analysis AI post-training projects.
-- Ext #74 — Pooled-Wallet Multi-Hub MCP & Edge R2/D1 Syndicator (`pooled-wallet-mcp-hub-syndicator`, extending Core #02, #05, #08): Nightly 166x-compressed public-record snapshot publisher to Cloudflare R2/D1 exposing one unified OpenAPI/MCP gateway across API.market, Zyla API Hub, RapidAPI, Apify Store, and x402 Base USDC.
+### 1. Isolated Low-Competition Resting Liquidity Mining (Kalshi LIP + Polymarket US)
+Paid once per second (1 snapshot/sec) by CFTC-regulated exchanges just for keeping two-sided resting quotes near fair value — even if zero orders ever fill — running in a standalone, capped worker isolated from directional trading engines:
+- Live pools: Target `Competition: Low` slow-drifting pools on https://kalshi.com/incentives (current term through January 1, 2027), including Rainy weekdays by city ($7,200), Christmas + New Year's Eve rain ($10,200 combined), Snow Days by City ($4,255), NHL 40+ Goals + 90+ Points ($7,100 combined), Zyn POS growth ($2,480), and Sportsbook Ad spend ($2,270), plus weekly resting/fill pools at https://docs.polymarket.us/incentives.
+- Safety & yield: Quote at Kalshi's 1/5 Target Size Reference Price (full 1.0x score multiplier without sitting exposed alone on a 1-lot top tick), anchor fair value to NOAA weather ensembles and 6-way devig consensus with a VPIN quote-pull shield, and earn 3.5% base APY on resting Kalshi cash simultaneously.
 
-### B. Consolidated 12-Play Pure-Revenue Priority Lineup
-1. Isolated Low-Competition Resting Liquidity Mining (`Ext #70`)
-2. Overnight 64-Rollout GRPO-Calibrated RL Task Mining (`Core #43` + `Ext #71`)
-3. SEC Corporate-Action Odd-Lot Buyback Arbitrage (`Core #06` + `Core #68`)
-4. Standing Instant-Buyback Spread Arbitrage (`Core #61`, `Core #69` + `Ext #72`)
-5. Guaranteed-Hourly Coding, Quant & Data AI Rubric Work (`Ext #73`)
-6. Treasury Float & Eligible Cash Settlement Filings (`Core #68`)
-7. Unified Patents PATROLL Prior-Art Bounty Loop (`Core #41` + `Core #67` — 9/9 Dec 2026 contests submitted live)
-8. 24/7 Metaculus Bot Tournament Daemon (`Core #40`)
-9. Zero-Stake CrunchDAO Equity USDC Harness & Superteam Agent Poller (`Core #37` + `Core #42`)
-10. 30 Apify Pay-Per-Event Actors + Pooled-Wallet MCP Hub Syndication (`Track 01` + `Ext #74`)
-11. 7 Pure-Forge Enterprise Jira & Confluence Compliance Apps on Atlassian Marketplace (`Track 02`)
-12. 3 Regulatory Engineering Books on Amazon KDP (`Core #48`) + Cross-Linked Live Calculator Hubs (`Track 04`)
+### 2. Overnight GRPO-Calibrated RL Task Mining Against Pre-Funded Lab Bounties (Core #43)
+Convert Hugging Face PRO 16-CPU sandboxes, student AI quotas, and local 32 GB compute directly into pre-funded coding environments (labs spend ~$2,400 in training compute per task, so pre-verified tasks command fixed piece-rates):
+- Verified payouts: Prime Intellect open bounties pay $100-$500 per open-access task and $1,000-$5,000+ per benchmark port, while RL environment vendors like HUD (https://www.rl-list.com/) clear $200-$2,000 per accepted SWE task.
+- Action: Wire a 64-rollout pass-rate calibrator onto the 3.21s anti-cheat Docker factory (`ws1a_rl_env_foundry.py`) to mine MIT/Apache bug-fix commits overnight, discard 0% and 100% duds, and output only tasks proven to hit buyers' required ~2%-25% solve window.
+
+### 3. SEC Corporate-Action Odd-Lot Buyback Arbitrage (Core #06 + Core #68 — Live SEER Spread)
+Contractual SEC corporate share-repurchase spreads in a $0-reorg-fee brokerage account (verify $0 voluntary tender fee first):
+- Live December 2026 trade: Buy 99 shares of NASDAQ: SEER around $1.935 ($191.57 total) and tender all 99 shares with Odd-Lot Priority ahead of broker cutoff (offer expires December 29, 2026 at 5:00 PM ET) into Seer's $2.05-$2.35 buyback (no minimum tender or financing condition) for +$11.38 (+5.94%) at the $2.05 floor up to +$41.08 (+21.4%) at the $2.35 ceiling in 12 days, while https://apify.com/rbviv-systems/sec-special-situations-arbitrage flags all 15-30 new odd-lot filings per year automatically.
+
+### 4. Standing Instant-Buyback Spread Arbitrage (Core #61 + Core #69 — Zero Waiting for Buyers)
+Match live underpriced Buy-It-Now listings directly against standing instant-cash buyout desks where the exit bid already exists:
+- Vaulted Slabs, ISBNs & Industrial Surplus: `psa-alt-vault-fee-spread-comps` (Core #69) and `radwell-plc-surplus-engine` (Core #61) scan live marketplace asks against zero-fee instant buyout rails — including PSA Partner Offers (0% seller fee, instant Stripe payout on vaulted slabs at https://www.psacard.com/info/psa-partner-offers), 30+ standing ISBN cash-buyback vendors via BookScouter workflows, and industrial PLC surplus buyout quotes — alerting only when `Live Ask + Shipping < Standing Instant Cash Bid`.
+
+### 5. Guaranteed-Hourly Coding, Quant & Data AI Rubric Work Multiplied by Local Tooling
+Zero contest or storefront variance — paid strictly per logged hour of accepted rubric and code-review work:
+- Verified December 2026 rates: Across open remote AI training listings on https://www.mercor.com/resources/experts/remote-ai-training-projects/ (plus coding/quant queues on DataAnnotation and Alignerr), 39 open software engineering projects pay a median of $70-$120/hr (up to $250/hr), 22 finance projects pay $70-$110/hr, and 15 data analysis projects pay $70-$95/hr to write coding tasks, rubrics, and model evaluations.
+
+### 6. Treasury Float & December 31 Cash Settlement Claims (Core #68)
+- Park idle cash and 0%-APR float in state-tax-exempt Treasury ETFs (USFR/SGOV), and submit eligible December 31 cash claims (John Deere $99M repair settlement and DOJ Western Union $145.7M remission pool tracked in Core #68).
+
+### 7. Unified Patents PATROLL Prior-Art Bounty Pipeline (Core #41 + Core #67)
+- 9 live $2,000 entries ($18,000 pool) are already submitted and server-confirmed across the December 19-20 contests (graded over 4-8 weeks), while the automated contest monitor polls every 6 hours for new $2,000-$5,000 monthly contests.
+- Action: Confirm private payout details at https://patroll.unifiedpatents.com so any winning or runner-up award disburses smoothly.
+
+### 8. 24/7 Metaculus Bot Tournament Daemon (Core #40 — Active $50,000 Bot Pool)
+- Scheduled 15-minute forecasting daemon targeting the active $50,000 Fall 2026 FutureEval Bot Tournament (closing in 3 weeks), $5,000 Metaculus Cup Fall 2026, and $7,500 Market Pulse Challenge 26Q4.
+- Action: Register the bot at https://www.metaculus.com/tournaments/ and add `METACULUS_API_TOKEN` to `%USERPROFILE%\.rbviv\daemons.env` to turn on live scored tournament forecasts.
+
+### 9. Zero-Stake CrunchDAO Equity USDC Harness & Superteam Agent Poller (Core #37 + Core #42)
+- CrunchDAO (Core #37): Connect a free CLI token from https://hub.crunchdao.com to submit $0-stake ridge/tree models into active USDC-on-Solana equity crunches (skipping the paused Synth crypto subnet).
+- Superteam Agent Poller (Core #42): Runs every 30 minutes to surface open USDC developer and agent bounties.
+
+### 10. 30 Apify Pay-Per-Event Actors + Pooled-Wallet MCP Hub Syndication (Track 01)
+- Apify + x402 (live now): 5 Actors are public today at https://apify.com/rbviv-systems alongside the Cloudflare x402 Base USDC worker at https://x402-edgar-fda-mcp.rbviv-x402.workers.dev, with the remaining 25 pre-built PPE Actors auto-dripping 5/day; complete private payout/tax onboarding inside https://console.apify.com.
+- Pooled-wallet API hubs: Push nightly compressed public-record diffs onto free Cloudflare R2/D1 and list one unified OpenAPI/MCP gateway on https://api.market (80% seller keep, single MCP gateway), Zyla API Hub (~76% keep, pooled Zyla Credits), and RapidAPI (~73.5% keep) so prepaid hub wallets pay per automated agent call at $0 server cost.
+
+### 11. 7 Pure-Forge Enterprise Jira & Confluence Compliance Apps on Atlassian Marketplace (Track 02)
+- All 7 SOX, SLA, EU AI Act, and Connect-to-Forge migration apps sit verified and ready for deployment (0% Atlassian platform cut up to $1M).
+- Action: Run `forge login`, complete Atlassian vendor payout onboarding, and deploy (`forge register` + `forge deploy -e production`).
+
+### 12. 3 Amazon KDP $12.99 Technical Books (Core #48) + Cross-Linked Live Calculators (Track 04)
+- Upload the 3 print-ready PDFs, EPUB3s, and zero-EXIF covers at https://kdp.amazon.com after the 60-second tax interview, and cross-link all 30 Apify READMEs and books into the 6 live calculator hubs (https://raybv-iv.github.io/eu-ai-act-fee-calculator-pages/, https://raybv-iv.github.io/forced-migration-2027-calculators/, https://raybv-iv.github.io/marketcall-paypercall-calculators/, https://raybv-iv.github.io/b2b-cost-recovery-calculators/, https://raybv-iv.github.io/state-regulatory-fee-calculators/, and https://raybv-iv.github.io/special-situations-command-center/) with approved partner/pay-per-call links (keeping all paid storefront fees locked behind the first >=$24.00 of realized house money).
